@@ -138,3 +138,4 @@ footer .socialLinks{gap:2px;flex-wrap:nowrap}
 @media(max-width:600px){footer{flex-direction:column;justify-content:center;gap:12px}.footerSocial{justify-content:center}}
 
 .detailTop .microClose{justify-content:flex-end}
+.darkBtn.locating{opacity:.6;cursor:progress}

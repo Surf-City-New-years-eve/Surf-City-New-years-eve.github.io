@@ -214,7 +214,7 @@ function openDetail(id){const source=byEvent(id);if(!source)return;
    <p>${esc(e.fullTitle)}</p>
   </header>
   <div class="detailColumns"><dl class="fields">${fields}</dl>${posterPreview(e)}</div>
-  <div class="detailActions"><a class="primaryBtn" target="_blank" rel="noopener" href="${esc(e.instagram)}">${esc(t('reserve'))} <i data-icon="external"></i></a><a class="darkBtn" target="_blank" rel="noopener" href="${url}"><i data-icon="location"></i> ${esc(t('directions'))}</a></div>`;
+  <div class="detailActions"><a class="primaryBtn" target="_blank" rel="noopener" href="${esc(e.instagram)}">${esc(t('reserve'))} <i data-icon="external"></i></a><a class="darkBtn" target="_blank" rel="noopener" href="${url}" data-directions="${e.point[1]},${e.point[0]}"><i data-icon="location"></i> ${esc(t('directions'))}</a></div>`;
  const dialog=byId('detail');
  state.selected=id;
  window.coastMap?.setEvents(visible.map(localizedEvent),id);
@@ -357,3 +357,19 @@ byId('detail').addEventListener('close',()=>{
 });
 window.addEventListener('hashchange',showPage);
 applyTranslations();icons();mobile('map');showPage();render();window.coastMap=buildCoastMap({onSelect:openDetail,onPick:pickProgram,icon});window.coastMap.setEvents(visible.map(localizedEvent),state.selected);window.coastMap.fit();
+
+/* Cómo llegar: usa la ubicación actual de la persona como punto de partida */
+document.addEventListener('click',ev=>{
+ const a=ev.target.closest('a[data-directions]');
+ if(!a||!navigator.geolocation)return;
+ ev.preventDefault();
+ if(a.classList.contains('locating'))return;
+ const base='https://www.google.com/maps/dir/?api=1&travelmode=driving&destination='+a.dataset.directions;
+ const go=url=>{a.classList.remove('locating');const w=window.open(url,'_blank','noopener');if(!w)location.href=url};
+ a.classList.add('locating');
+ navigator.geolocation.getCurrentPosition(
+  p=>go(base+'&origin='+p.coords.latitude.toFixed(6)+','+p.coords.longitude.toFixed(6)),
+  ()=>go(base),
+  {enableHighAccuracy:true,timeout:10000,maximumAge:0}
+ );
+},true);
