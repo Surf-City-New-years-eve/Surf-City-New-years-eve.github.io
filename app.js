@@ -165,7 +165,7 @@ function pickProgram(events){
   const e=localizedEvent(byEvent(item.id));
   return '<button type="button" data-show="'+e.id+'"><strong>'+esc(e.event)+'</strong><span>'+esc(dateLabel(e))+'</span></button>';
  }).join('');
- byId('detailBody').innerHTML='<header class="detailTop"><div class="micro">'+esc(t('chooseEvent'))+'<button class="iconBtn" data-close aria-label="'+esc(t('closeEvent'))+'"><i data-icon="x"></i></button></div><h2 id="detailTitle">'+esc(events[0].name)+'</h2></header><div class="programChoices">'+buttons+'</div>';
+ byId('detailBody').innerHTML='<header class="detailTop"><div class="micro microClose"><button class="iconBtn" data-close aria-label="'+esc(t('closeEvent'))+'"><i data-icon="x"></i></button></div><h2 id="detailTitle">'+esc(events[0].name)+'</h2></header><div class="programChoices">'+buttons+'</div>';
  icons(detail);showDialog(detail);
 }
 function posterMarkup(e){
