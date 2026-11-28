@@ -80,8 +80,8 @@ window.EVENTOS = [
       "Música en vivo"
     ],
     "point": [
-      -89.3541884,
-      13.4851384
+      -89.3552245,
+      13.4855656
     ],
     "thumb": "assets/logo-casa-marina.webp",
     "poster": "assets/arte-casa.jpg",
@@ -108,14 +108,13 @@ window.EVENTOS = [
       "Fuegos artificiales"
     ],
     "point": [
-      -89.34018707,
-      13.48498535
+      -89.3400869,
+      13.4845609
     ],
     "thumb": "assets/thumb-rooftop.webp",
     "poster": "assets/arte-rooftop.webp",
     "posterWidth": 1080,
     "posterHeight": 1920,
-    "posterNote": "Arte de referencia de la edición Sunrise 2026.",
     "agendaLogo": "assets/agenda/rooftop.png",
     "cardBackground": "assets/fondos/rooftop.webp"
   },
@@ -140,8 +139,8 @@ window.EVENTOS = [
       "Fuegos artificiales"
     ],
     "point": [
-      -89.59717,
-      13.51107
+      -89.5968301,
+      13.5109709
     ],
     "thumb": "assets/thumb-nawi.webp",
     "poster": "assets/arte-nawi.png",
@@ -169,8 +168,8 @@ window.EVENTOS = [
       "DJ"
     ],
     "point": [
-      -89.59717,
-      13.51107
+      -89.5968301,
+      13.5109709
     ],
     "thumb": "assets/thumb-nawi-24.webp",
     "poster": "assets/arte-nawi-24.png",
@@ -189,7 +188,7 @@ window.EVENTOS = [
     ],
     "time": "",
     "place": "Royal Decameron Salinitas",
-    "area": "Salinitas",
+    "area": "Playa Los Cóbanos",
     "department": "Sonsonate",
     "details": "decoración temática, batucada, música DJ, show de ballet, orquesta en vivo, fiesta temática con neón y conteo regresivo.",
     "instagram": "https://www.instagram.com/decameroncentroamerica/",
@@ -198,8 +197,8 @@ window.EVENTOS = [
       "Música en vivo"
     ],
     "point": [
-      -89.81583,
-      13.53292
+      -89.816614,
+      13.533018
     ],
     "thumb": "assets/thumb-decameron.webp",
     "poster": "assets/invitacion-decameron.webp",
@@ -219,7 +218,7 @@ window.EVENTOS = [
     ],
     "time": "",
     "place": "Royal Decameron Salinitas",
-    "area": "Salinitas",
+    "area": "Playa Los Cóbanos",
     "department": "Sonsonate",
     "details": "Yoga Decameron Experience, Sunset Party, desfile de personajes infantiles, desfile navideño, entrega de regalos, noche de karaoke y discoteca.",
     "instagram": "https://www.instagram.com/decameroncentroamerica/",
@@ -227,8 +226,8 @@ window.EVENTOS = [
       "Actividades familiares"
     ],
     "point": [
-      -89.81583,
-      13.53292
+      -89.816614,
+      13.533018
     ],
     "thumb": "assets/thumb-decameron.webp",
     "poster": "assets/invitacion-decameron.webp",
@@ -258,8 +257,8 @@ window.EVENTOS = [
       "Fuegos artificiales"
     ],
     "point": [
-      -89.4434399,
-      13.4958905
+      -89.4433397,
+      13.4962381
     ],
     "thumb": "assets/thumb-garten.webp",
     "poster": "assets/invitacion-garten.jpg",
@@ -287,8 +286,8 @@ window.EVENTOS = [
       "Cena"
     ],
     "point": [
-      -89.43825531,
-      13.49571991
+      -89.4385273,
+      13.4961016
     ],
     "thumb": "assets/logo-nantal.webp",
     "poster": "assets/invitacion-nantal.jpg",
@@ -316,8 +315,8 @@ window.EVENTOS = [
       "Música en vivo"
     ],
     "point": [
-      -89.37434,
-      13.49239
+      -89.3744844,
+      13.4921714
     ],
     "thumb": "assets/thumb-acantilados.webp",
     "poster": "assets/arte-acantilados.jpg",
