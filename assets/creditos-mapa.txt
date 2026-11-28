@@ -1,0 +1,29 @@
+Cartografía de referencia
+
+Tierra y línea de costa: Natural Earth, escala 1:10 millones, dominio público.
+https://www.naturalearthdata.com/
+Conversión GeoJSON de AshKyd / geojson-regions, archivos SLV, GTM, HND y NIC.
+https://github.com/AshKyd/geojson-regions
+
+Límites departamentales: © Highsoft AS, basados en Natural Earth.
+https://code.highcharts.com/mapdata/countries/sv/sv-all.topo.json
+
+Carreteras, lagos y estero de Jaltepeque: © colaboradores de OpenStreetMap.
+https://www.openstreetmap.org/copyright
+Datos sujetos a la Open Database License 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+Los caminos se extrajeron de geometrías de OSRM y se simplificaron para esta vista.
+Los polígonos de agua se obtuvieron de Nominatim. Esta cartografía ofrece una
+vista general de la costa; los caminos incluidos son una selección de la red.
+
+Mapbox GL JS 1.13.3: © Mapbox. Ver mapbox-gl-LICENSE.txt.
+Red vial procedente de OpenStreetMap. © colaboradores de OpenStreetMap.
+Licencia Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright
+Fuente: OpenStreetMap Highways for Central America, capa OSM_CA_Highways.
+https://services6.arcgis.com/Do88DoK2xjTUCXd1/arcgis/rest/services/OSM_CA_Highways/FeatureServer/0
+
+Este extracto de la red costera salvadoreña contiene vías principales,
+secundarias y terciarias de la región, con mayor detalle de calles locales 
+de Salinitas a La Libertad y en el entorno de la Costa del Sol.
+La geometría se simplificó para mostrarla en un mapa turístico.
+

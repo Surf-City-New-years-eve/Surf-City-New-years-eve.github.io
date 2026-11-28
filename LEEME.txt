@@ -1,0 +1,8 @@
+FIN DE AÑO EN LA COSTA · EL SALVADOR
+
+Para abrir el sitio, extraé la carpeta y abrí index.html. Para subirlo a un hosting estático, copiá los archivos y assets al mismo directorio.
+
+eventos.js contiene el contenido de las fichas. Las coordenadas se guardan en el orden longitud, latitud. El marcador de Astra representa la cena en Bahía del Sol. La agenda incluye una fecha por cada actividad programada.
+mapa.js controla Mapbox GL JS 1.13.3. La cartografía regional y el motor están incluidos y funcionan sin token. En un hosting HTTP(S), con internet y al acercarse, el mapa también puede mostrar detalle de OpenFreeMap. Sin WebGL se activa la representación vectorial local.
+estilos.css contiene el tema negro. Inclusive Sans se usa para la lectura y Barlow Condensed para los titulares. Ambas familias están incluidas.
+Los afiches, miniaturas y el ícono del sitio están en assets. Los créditos cartográficos y las licencias de Mapbox GL JS, Barlow e Inclusive Sans también están en esa carpeta.

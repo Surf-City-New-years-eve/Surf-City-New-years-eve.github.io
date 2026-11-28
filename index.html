@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es-SV">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080808"><meta name="description" content="Explorá las cenas, fiestas y eventos de diciembre de 2026 en la costa de El Salvador. Ubicá cada sede y consultá su programa.">
+<title>Fin de año en la costa · El Salvador</title>
+<link rel="icon" href="assets/fiesta.svg"><link rel="preload" href="assets/barlow-condensed-bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/mapbox-gl.css"><link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="skip" href="#events">Saltar a los eventos</a>
+<header class="top">
+<a class="brand" href="#mapa" aria-label="Surf City El Salvador, ir al mapa de eventos"><img src="assets/surf-city-el-salvador.png" width="1852" height="458" alt="Surf City El Salvador"></a>
+<nav aria-label="Navegación principal"><a href="#mapa" id="mapnav">Mapa de eventos</a><a href="#agenda" id="agendanav">Agenda</a></nav>
+<div class="headerTools"><button type="button" id="openSearch" aria-label="Buscar por playa"><i data-icon="search"></i></button><button type="button" id="openMenu" aria-label="Abrir navegación" aria-haspopup="dialog" aria-controls="siteMenu"><i data-icon="menu"></i></button></div>
+</header>
+<main id="mapPage">
+<h1 class="sr">Mapa de eventos de fin de año en la costa de El Salvador</h1>
+<div class="explorer" data-mobileview="map">
+<section class="side" aria-labelledby="events">
+<button class="sheetGrip" id="sheetGrip" type="button" data-toggle-sheet aria-label="Mostrar lista de eventos" aria-expanded="false" aria-controls="cards"></button>
+<div class="sideHead"><h2 class="sr" tabindex="-1" id="events">Eventos</h2><button type="button" class="filterbtn desktopFilters" data-filters><i data-icon="filter"></i>Filtros <span class="filterCount"></span></button><button type="button" class="viewSwitch" id="toggleList" data-toggle-sheet aria-expanded="false" aria-controls="cards"><i data-icon="list"></i><span>Ver lista</span></button></div>
+<div class="activeFilters" id="activeFilters"></div><div id="cards" class="cards" aria-label="Resultados"></div></section>
+<section class="mapPanel" aria-label="Mapa de eventos en la costa salvadoreña"><div id="map"></div><div id="geoFallback" hidden></div>
+<div id="overlay" class="overlay"></div>
+<label class="mapSearch"><input id="search" autocomplete="off" type="search" placeholder="Buscar por playa" aria-label="Buscar por playa"><i data-icon="search"></i></label>
+<button type="button" class="filterbtn mapFilters" data-filters><i data-icon="filter"></i>Filtros <span class="filterCount"></span></button>
+<div class="mapControls"><button id="fit" aria-label="Ver todas las sedes" title="Ver todas las sedes"><i data-icon="fit"></i></button><div class="zoomGroup"><button id="zoomIn" aria-label="Acercar mapa"><i data-icon="plus"></i></button><button id="zoomOut" aria-label="Alejar mapa"><i data-icon="minus"></i></button><button id="north" aria-label="Orientar el mapa al norte" title="Orientar al norte"><i data-icon="north"></i></button></div></div>
+<div id="mapCredit" class="mapCredit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a> · <button data-credits>Créditos</button></div>
+</section></div></main>
+<main id="agendaPage" class="agenda" hidden><div class="agendaHead"><h2>Agenda de eventos</h2><button class="filterbtn" data-filters><i data-icon="filter"></i> Filtros<span class="filterCount"></span></button></div><div id="agendaList"></div></main>
+<dialog id="detail" aria-labelledby="detailTitle"><div id="detailBody"></div></dialog>
+<aside class="agendaPromo" id="agendaPromo"><a href="#agenda"><span class="promoDate">24 Y 31 DIC <b>2026</b></span><strong>FIN DE AÑO EN LA COSTA</strong><span class="promoLink">Ver agenda</span></a></aside>
+<footer><nav aria-label="Enlaces del pie"><a href="#mapa">Mapa de eventos</a><a href="#agenda">Agenda</a></nav></footer><div id="announcement" class="sr" role="status" aria-live="polite"></div>
+<dialog id="filters" aria-labelledby="filterTitle"><form id="filterForm"><header class="dialogHead"><h2 id="filterTitle">Filtros</h2><button class="iconBtn" type="button" data-close aria-label="Cerrar filtros"><i data-icon="x"></i></button></header><div id="filterOptions"></div><div class="actions"><button type="button" id="clear" class="textBtn">Restablecer</button><button class="primaryBtn" type="button" id="apply">Ver eventos</button></div></form></dialog>
+<dialog id="siteMenu" aria-label="Navegación del sitio"><button class="iconBtn navClose" type="button" data-close aria-label="Cerrar navegación"><i data-icon="x"></i></button><nav class="menuLinks" aria-label="Navegación del sitio"><a href="#mapa">Mapa de eventos</a><a href="#agenda">Agenda</a></nav></dialog>
+<dialog id="siteSearch" aria-labelledby="searchTitle"><header class="dialogHead"><h2 id="searchTitle">Buscar por playa</h2><button class="iconBtn" data-close aria-label="Cerrar búsqueda"><i data-icon="x"></i></button></header><label class="searchField"><input type="search" id="globalQuery" placeholder="Buscar por playa" aria-label="Buscar por playa"><i data-icon="search"></i></label><div id="globalResults" class="globalResults"></div></dialog>
+
+<dialog id="posterView" aria-labelledby="posterTitle">
+ <header class="dialogHead"><h2 id="posterTitle">Invitación</h2><button class="iconBtn" type="button" data-close aria-label="Cerrar invitación" autofocus><i data-icon="x"></i></button></header>
+ <p id="posterNote" hidden></p>
+ <div id="posterStage"><button id="fullPoster" type="button" data-zoom-poster aria-label="Ampliar afiche" aria-pressed="false"></button></div>
+</dialog>
+<dialog id="credits" aria-labelledby="creditTitle"><header class="dialogHead"><h2 id="creditTitle">Créditos del mapa</h2><button class="iconBtn" data-close aria-label="Cerrar créditos"><i data-icon="x"></i></button></header><div class="creditText"><p>Mapa interactivo con Mapbox GL JS. La costa procede de Natural Earth. Los límites departamentales son de Highsoft.</p><p>Las carreteras y cuerpos de agua utilizan datos de colaboradores de OpenStreetMap, disponibles bajo ODbL. El detalle adicional en línea procede de OpenFreeMap y OpenMapTiles.</p><p><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · <a href="https://www.highcharts.com/docs/maps/map-collection" target="_blank" rel="noopener">Highsoft</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></p></div></dialog>
+<script src="assets/mapbox-gl-csp.js"></script><script src="eventos.js"></script><script src="cartografia.js"></script><script src="mapa.js"></script><script src="app.js"></script>
+</body></html>
